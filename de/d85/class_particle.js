@@ -1,0 +1,26 @@
+var class_particle =
+[
+    [ "GetDirectParticleEffect", "de/d85/class_particle.html#af3ae2f58465f93c8a2ffeea8fedd0a08", null ],
+    [ "GetMaxLifetime", "de/d85/class_particle.html#a0ddee27a4cdeae4d7019101b79e355e7", null ],
+    [ "GetParticleCount", "de/d85/class_particle.html#a55a103d017234bd8a62978817c470a28", null ],
+    [ "GetParticleID", "de/d85/class_particle.html#a84dd502046f5449b494505d90b0e9565", null ],
+    [ "GetParticleParent", "de/d85/class_particle.html#a4e1d2478e712d0382f57bc037701d9d3", null ],
+    [ "HasActiveParticle", "de/d85/class_particle.html#a323bed559bfec7d95837e8ff16dc455d", null ],
+    [ "IsRepeat", "de/d85/class_particle.html#ac533cdcafb6b715c4d818b991550058d", null ],
+    [ "ParticleInit", "de/d85/class_particle.html#a1a59ef10db9bb7fd461aba789a5b5bf7", null ],
+    [ "Play", "de/d85/class_particle.html#a2869bec44e343f815602246fa8e33d3a", null ],
+    [ "PlayParticle", "de/d85/class_particle.html#a6e115cbbef0d51e7eaa32edffa9eab2c", null ],
+    [ "PlayParticleEx", "de/d85/class_particle.html#a7ca400acb7e455a85554fd29a1fa59b2", null ],
+    [ "RandWiggleFloat", "de/d85/class_particle.html#adc29b2ac6bf35e02b2354f0c65c82774", null ],
+    [ "RandWiggleVector", "de/d85/class_particle.html#aa465acab38286d60ef0fcc8632e41a19", null ],
+    [ "SetSource", "de/d85/class_particle.html#a61b374432b504a533682a9e5bdeb42cb", null ],
+    [ "Stop", "de/d85/class_particle.html#ae9d5642dc992c942c1ae2f221e064921", null ],
+    [ "StopParticle", "de/d85/class_particle.html#a1f1ba09a00a51f0cad7cf24fc7f81f99", null ],
+    [ "UpdateState", "de/d85/class_particle.html#ac8b7e4855e04e617ce3b5d78e6d36d2e", null ],
+    [ "m_IsRepeat", "de/d85/class_particle.html#a0168881afd57776c46cefc86cd3c851a", null ],
+    [ "m_Lifetime", "de/d85/class_particle.html#a9bf4488689ed05efcb3651a5af3b6ead", null ],
+    [ "m_ParentObject", "de/d85/class_particle.html#aafbb17802156fc5507955e1c7a34bf66", null ],
+    [ "m_ParticleEffect", "de/d85/class_particle.html#a2b0d832016c9c88246affb21f3141201", null ],
+    [ "m_ParticleID", "de/d85/class_particle.html#ab065f888d1a573637a8028b836d6bc4b", null ],
+    [ "m_PreviousFrame", "de/d85/class_particle.html#a880d8b6fe3224780f63cc02e28fbe348", null ]
+];

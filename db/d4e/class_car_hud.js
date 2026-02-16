@@ -1,0 +1,28 @@
+var class_car_hud =
+[
+    [ "HideVehicleInfo", "db/d4e/class_car_hud.html#a8863583276305017dd76f004e5957216", null ],
+    [ "Init", "db/d4e/class_car_hud.html#a13d4b6e553fed67d4ec19ded3ebe5e26", null ],
+    [ "RefreshVehicleHud", "db/d4e/class_car_hud.html#abe14e748196efbb2fd05c4c9e02c61ef", null ],
+    [ "ShowVehicleInfo", "db/d4e/class_car_hud.html#a966d040ee3295ed4529982bedcd0ff07", null ],
+    [ "m_CurrentVehicle", "db/d4e/class_car_hud.html#a50d22924e30eeb3fe9dd964156c730a9", null ],
+    [ "m_TimeSinceLastEngineLightChange", "db/d4e/class_car_hud.html#a121ae05352c96217326540403dd1fd9c", null ],
+    [ "m_VehicleBatteryLight", "db/d4e/class_car_hud.html#aa23e28b06f0f6e957aca858b14e4d16e", null ],
+    [ "m_VehicleDamageZoneHitEngineState", "db/d4e/class_car_hud.html#aefdf905773ecc1077f2eb4ab22ceb5c9", null ],
+    [ "m_VehicleDamageZonesHitTimer", "db/d4e/class_car_hud.html#a762ecfaf5332b5cc030e115b4a828502", null ],
+    [ "m_VehicleEngineLight", "db/d4e/class_car_hud.html#abda51f31739885f148e3f53ab3a659e8", null ],
+    [ "m_VehicleFuelLight", "db/d4e/class_car_hud.html#a6881a816931bb0161730df46bc7efcc5", null ],
+    [ "m_VehicleFuelPointer", "db/d4e/class_car_hud.html#a32973f7348df1359b08833ddc005982a", null ],
+    [ "m_VehicleGearCount", "db/d4e/class_car_hud.html#a885d531e1fe0d47414f1ad6631f93a5d", null ],
+    [ "m_VehicleHandBrakeLight", "db/d4e/class_car_hud.html#a605b3bc10c0232a55afafbcb78c4310f", null ],
+    [ "m_VehicleHasCoolant", "db/d4e/class_car_hud.html#ac435b2d3e163b0959b7fc404087eb2fe", null ],
+    [ "m_VehicleOilLight", "db/d4e/class_car_hud.html#aec5d295a9cf2cbb4f45c6c102a7201bb", null ],
+    [ "m_VehicleRPMDial", "db/d4e/class_car_hud.html#add0e81386915cdbc83c1bb4e19add609", null ],
+    [ "m_VehicleRPMPointer", "db/d4e/class_car_hud.html#a8e3d1052615182be70ed1527ee9a0f95", null ],
+    [ "m_VehicleRPMRedline", "db/d4e/class_car_hud.html#a0fc36ad68fb3cb9483da12c447965f51", null ],
+    [ "m_VehicleSpeedPointer", "db/d4e/class_car_hud.html#a4a5b5f2fd1eb801b4a4ca1a0e327f5c6", null ],
+    [ "m_VehicleSpeedValue", "db/d4e/class_car_hud.html#a917381c0e707f87ed405b2babe483e25", null ],
+    [ "m_VehicleTemperatureIndicator", "db/d4e/class_car_hud.html#a961aff87fc88cbfc307edd1a910f90b5", null ],
+    [ "m_VehicleTemperatureLight", "db/d4e/class_car_hud.html#a881fba14bbab71b185d0ad1c11c791d1", null ],
+    [ "m_VehicleTemperaturePointer", "db/d4e/class_car_hud.html#a288cf48487ca2999d86225fe7bcafb29", null ],
+    [ "m_VehicleWheelLight", "db/d4e/class_car_hud.html#a40af35c5e17bab307dc516cd50f3c5d6", null ]
+];

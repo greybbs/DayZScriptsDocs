@@ -1,0 +1,26 @@
+var class_player_agent_pool =
+[
+    [ "PlayerAgentPool", "da/da3/class_player_agent_pool.html#a5377987ac16ee3303e87931e80d4768a", null ],
+    [ "AddAgent", "da/da3/class_player_agent_pool.html#a8c9c8688caa2a8c1b5c236e590aca79b", null ],
+    [ "AntibioticsAttack", "da/da3/class_player_agent_pool.html#aaf4aee025aaa656f10e75ab64fc49f81", null ],
+    [ "DigestAgent", "da/da3/class_player_agent_pool.html#ad9c503ddfc066c67a531769d4c87f34c", null ],
+    [ "DrugsAttack", "da/da3/class_player_agent_pool.html#a23e1089fb1c33125e6187495876d6d41", null ],
+    [ "GetAgents", "da/da3/class_player_agent_pool.html#aa67ee34a1b1b5c6b3e100fa51924d8b3", null ],
+    [ "GetSingleAgentCount", "da/da3/class_player_agent_pool.html#aed3c4abe1ca2167b15e3194d371530f5", null ],
+    [ "GetStorageVersion", "da/da3/class_player_agent_pool.html#ae0e2e2ad0199d6659dcdcb63b8fd21d6", null ],
+    [ "GetTemporaryResistance", "da/da3/class_player_agent_pool.html#aa80cfe43b7d45087081611e9b80b8dda", null ],
+    [ "GetTotalAgentCount", "da/da3/class_player_agent_pool.html#a2ad3ee66e827058bc63d8bcf3429dbf9", null ],
+    [ "GrowAgents", "da/da3/class_player_agent_pool.html#af38a116aee78ae180dc097f87e252a29", null ],
+    [ "ImmuneSystemTick", "da/da3/class_player_agent_pool.html#aae32ae5d0a6f8020a114621b79ce5edd", null ],
+    [ "OnStoreLoad", "da/da3/class_player_agent_pool.html#ad11fc8e98346091840a802b16203857d", null ],
+    [ "OnStoreSave", "da/da3/class_player_agent_pool.html#a1c8b25abed55bae169593cebe7c433ea", null ],
+    [ "ProcessTemporaryResistance", "da/da3/class_player_agent_pool.html#abe360329c7154486b66f2fac7b94b103", null ],
+    [ "ReduceAgent", "da/da3/class_player_agent_pool.html#ac99da939e93b6ccea31d2d581b662ebc", null ],
+    [ "RemoveAgent", "da/da3/class_player_agent_pool.html#a6b6b3a860e86745f53437f86f43bab9c", null ],
+    [ "RemoveAllAgents", "da/da3/class_player_agent_pool.html#a2acb1b2fb026cc52426ad74cd98cf69a", null ],
+    [ "SetAgentCount", "da/da3/class_player_agent_pool.html#ae3f172cafbfbbc2b3674d811c3e744b8", null ],
+    [ "SetTemporaryResistance", "da/da3/class_player_agent_pool.html#a4d50f6cbdb72ea2b4f3ea84d24a8bd58", null ],
+    [ "SpawnAgents", "da/da3/class_player_agent_pool.html#af10a2a2bcfe736076b44971902c20867", null ],
+    [ "m_AgentTemporaryResistance", "da/da3/class_player_agent_pool.html#a91042532078159fbf6923c54c1d9ee56", null ],
+    [ "m_PluginTransmissionAgents", "da/da3/class_player_agent_pool.html#a5aaec886508fbbc0d5dedaad77e174f8", null ]
+];

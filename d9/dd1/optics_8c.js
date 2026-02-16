@@ -1,0 +1,26 @@
+var optics_8c =
+[
+    [ "Crossbow_RedpointOptic", "df/d4f/class_crossbow___redpoint_optic.html", null ],
+    [ "LongrangeOptic", "d4/d53/class_longrange_optic.html", null ],
+    [ "SportingOptic", "df/d7b/class_sporting_optic.html", null ],
+    [ "PistolOptic", "da/d72/class_pistol_optic.html", null ],
+    [ "GrozaOptic", "d3/dfd/class_groza_optic.html", null ],
+    [ "ACOGOptic", "dc/d63/class_a_c_o_g_optic.html", null ],
+    [ "ACOGOptic_6x", "d4/db5/class_a_c_o_g_optic__6x.html", null ],
+    [ "KashtanOptic", "d3/d23/class_kashtan_optic.html", null ],
+    [ "M68Optic", "df/d97/class_m68_optic.html", null ],
+    [ "FNP45_MRDSOptic", "df/dd7/class_f_n_p45___m_r_d_s_optic.html", null ],
+    [ "KobraOptic", "dd/d85/class_kobra_optic.html", null ],
+    [ "StarlightOptic", "d4/dc4/class_starlight_optic.html", null ],
+    [ "MK4Optic_Tan", "d4/d5a/class_m_k4_optic___tan.html", null ],
+    [ "MK4Optic_Black", "d1/da8/class_m_k4_optic___black.html", null ],
+    [ "MK4Optic_Green", "da/df2/class_m_k4_optic___green.html", null ],
+    [ "GetCurrentNVType", "d9/dd1/optics_8c.html#ac1e86f9f8240aa963d3f1017295d5424", null ],
+    [ "InitOpticMode", "d9/dd1/optics_8c.html#ab62d58cd4b99bb7a04da7d2a581d669d", null ],
+    [ "IsSightOnly", "d9/dd1/optics_8c.html#a53249bbd13f69ea4abf1222789528637", null ],
+    [ "OnOpticEnter", "d9/dd1/optics_8c.html#abd3a4a614a190f02d393a9a6a7ae7425", null ],
+    [ "OnOpticModeChange", "d9/dd1/optics_8c.html#a862a03ba545d3b10592f5b321fb93843", null ],
+    [ "SetActions", "d9/dd1/optics_8c.html#afa39b7c4d3d085ef8514a87c32b81a4d", null ],
+    [ "UpdateSelectionVisibility", "d9/dd1/optics_8c.html#afd869e0eb1f4ff2c8ea08450bc43d7c5", null ],
+    [ "ItemOptics", "d9/dd1/optics_8c.html#af07d2bb1f2fcec71b32f575667094ae7", null ]
+];

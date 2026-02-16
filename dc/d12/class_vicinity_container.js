@@ -1,0 +1,28 @@
+var class_vicinity_container =
+[
+    [ "VicinityContainer", "dc/d12/class_vicinity_container.html#a9bd6e05919a97dbb467f76afd5d4c5c3", null ],
+    [ "CanOpenCloseContainerEx", "dc/d12/class_vicinity_container.html#aec42d5c1022f0bf727fe33ddd92c040c", null ],
+    [ "CollapseButtonOnMouseButtonDown", "dc/d12/class_vicinity_container.html#a2e6d425221b773bde189716d24de1a5d", null ],
+    [ "DraggingOverHeader", "dc/d12/class_vicinity_container.html#ac4e69f2b1e8d97784951a73cc70cd5a2", null ],
+    [ "DraggingOverIcon", "dc/d12/class_vicinity_container.html#acfde8c17c34b9acd5d7d74fab518751d", null ],
+    [ "ExpandCollapseContainer", "dc/d12/class_vicinity_container.html#ad89b4cc572eb380298cc50d43f7e133d", null ],
+    [ "GetVicinityIconsContainer", "dc/d12/class_vicinity_container.html#adacb291f6ecf1ab56b90f01cc600370b", null ],
+    [ "IsContainerWithCargoActive", "dc/d12/class_vicinity_container.html#a781ac47521911af1e7161d960d1ffcad", null ],
+    [ "IsItemWithAttachmentsActive", "dc/d12/class_vicinity_container.html#ac08fbaf19e4a2557eedfd3be2adc4e3b", null ],
+    [ "IsItemWithCategoriesActive", "dc/d12/class_vicinity_container.html#acf156c379742b177a8542db48a92d583", null ],
+    [ "IsVicinityContainerIconsActive", "dc/d12/class_vicinity_container.html#a993ea85259f97c10a578a1e064778f6c", null ],
+    [ "OnChildAdd", "dc/d12/class_vicinity_container.html#a024c16865b00457e4f517a198ed5e41f", null ],
+    [ "OnChildRemove", "dc/d12/class_vicinity_container.html#a80f92ae2e712f10736201976e07bc446", null ],
+    [ "OnDropReceivedFromEmptySpace", "dc/d12/class_vicinity_container.html#a1122c0eda021be9311216e08d4aa9ba6", null ],
+    [ "OnDropReceivedFromHeader", "dc/d12/class_vicinity_container.html#afa9c3092673ac20fbe183baedfb8c437", null ],
+    [ "OnDropReceivedFromIcon", "dc/d12/class_vicinity_container.html#a9b0dedf48abfa67646920864b79e454c", null ],
+    [ "OnLeftPanelDropReceived", "dc/d12/class_vicinity_container.html#a5cab12560dce6e3e04b63f3a7bc59c2f", null ],
+    [ "ToggleContainer", "dc/d12/class_vicinity_container.html#ad85901d3a34a48526a3b330529a66fae", null ],
+    [ "ToggleContainer", "dc/d12/class_vicinity_container.html#ad56a4b765f526d98ff139d66a36d7e69", null ],
+    [ "TraverseShowedItems", "dc/d12/class_vicinity_container.html#a209f7ae78ddb9d8b2fc06dde1c933440", null ],
+    [ "UpdateHeader", "dc/d12/class_vicinity_container.html#a59ef391d7190f3d04fc79281990226cf", null ],
+    [ "UpdateInterval", "dc/d12/class_vicinity_container.html#a89b4a6a74955ea0ece8567498af1deec", null ],
+    [ "DISTANCE_TO_ENTITIES", "dc/d12/class_vicinity_container.html#ac77332684fc20f59e4f7b2863a0a9375", null ],
+    [ "DISTANCE_TO_THE_REST", "dc/d12/class_vicinity_container.html#a32a50f168b0596d05b15c4be9b981330", null ],
+    [ "m_IsProcessing", "dc/d12/class_vicinity_container.html#a7f780300da219e82590fde6cd09fa7cb", null ]
+];

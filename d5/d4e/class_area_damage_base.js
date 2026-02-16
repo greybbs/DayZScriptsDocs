@@ -1,0 +1,28 @@
+var class_area_damage_base =
+[
+    [ "AreaDamageBase", "d5/d4e/class_area_damage_base.html#a75e3b70e5d769b47576df950a6a2e221", null ],
+    [ "EvaluateDamage", "d5/d4e/class_area_damage_base.html#ab37bf3af9fb5966af457695bfd308959", null ],
+    [ "EvaluateDamage_Common", "d5/d4e/class_area_damage_base.html#a1669784a3e54c411755be395208d2aff", null ],
+    [ "EvaluateDamage_Defer", "d5/d4e/class_area_damage_base.html#a31d9e7df22742d01fd13fd00bc182b30", null ],
+    [ "EvaluateDamage_DeferLoop", "d5/d4e/class_area_damage_base.html#a6a948be53cbdead85179b1d719b82cd2", null ],
+    [ "EvaluateDamage_Loop", "d5/d4e/class_area_damage_base.html#a0593964ba5a6a1c4bfbba06b2a5a230f", null ],
+    [ "GetRandomHitZone", "d5/d4e/class_area_damage_base.html#aec72f297ba1029c3d0a599c92d088796", null ],
+    [ "GetRaycastedHitZone", "d5/d4e/class_area_damage_base.html#a0307eabb717eebd6f158b4b6fc158b9c", null ],
+    [ "OnEnter", "d5/d4e/class_area_damage_base.html#abf400d72f63399fb7b05c10732cb08e7", null ],
+    [ "OnEnterClient", "d5/d4e/class_area_damage_base.html#a070606a1a5343199880cbb3374c641b1", null ],
+    [ "OnEnterServer", "d5/d4e/class_area_damage_base.html#aa58ad49a2b8e4f1f702cec4f60257ff0", null ],
+    [ "OnLeave", "d5/d4e/class_area_damage_base.html#a257fc18f2f5ee81a37bfc24865f5e0fc", null ],
+    [ "OnLeaveClient", "d5/d4e/class_area_damage_base.html#aa4b83b48eb58dc8eb59ba73d58137901", null ],
+    [ "OnLeaveServer", "d5/d4e/class_area_damage_base.html#a4a5b4db9994ce202f0a819d8990252d3", null ],
+    [ "m_AmmoName", "d5/d4e/class_area_damage_base.html#a69ad3362234086639789a2d83f9fc63a", null ],
+    [ "m_AreaDamage", "d5/d4e/class_area_damage_base.html#a083e853dbd4025aa3cfb2ccbdd673516", null ],
+    [ "m_DamageType", "d5/d4e/class_area_damage_base.html#af7eb6e7e2a1a203df477c5d4f1fcf376", null ],
+    [ "m_DeferDuration", "d5/d4e/class_area_damage_base.html#aa955a102beccbf37d65b6756caf85693", null ],
+    [ "m_DeferTimer", "d5/d4e/class_area_damage_base.html#a13ead31bf71be79709fda23b01191527", null ],
+    [ "m_HitZones", "d5/d4e/class_area_damage_base.html#aef5ddaa8fd448e194b4616e591aa5d5c", null ],
+    [ "m_LoopInterval", "d5/d4e/class_area_damage_base.html#a89181a8582599e96b74f5d36ed890d6e", null ],
+    [ "m_LoopTimer", "d5/d4e/class_area_damage_base.html#a97af19ea4c5c8b356b688b556f78da2f", null ],
+    [ "m_OthersDamage", "d5/d4e/class_area_damage_base.html#a3a559abcde0126fde721fc4954a75a75", null ],
+    [ "m_PlayerDamage", "d5/d4e/class_area_damage_base.html#a27531ca115ffcdba40643db458d8cc6e", null ],
+    [ "m_RaycastSources", "d5/d4e/class_area_damage_base.html#ab958d4fb394d6b39d24e7f99982e25fb", null ]
+];

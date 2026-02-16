@@ -1,0 +1,25 @@
+var class_boat_hud =
+[
+    [ "GetSpeedometer", "dc/d23/class_boat_hud.html#ab0abac4d7f283b91c28d68067ca5ca5a", null ],
+    [ "HideVehicleInfo", "dc/d23/class_boat_hud.html#a323ba943d9eea2dc5bbe9f6b53231bf1", null ],
+    [ "Init", "dc/d23/class_boat_hud.html#abfc499c04b7209d7b5a09200cd4b49fb", null ],
+    [ "RefreshVehicleHud", "dc/d23/class_boat_hud.html#a2277d63e9c1aeba4607ccbb17fae95a3", null ],
+    [ "ShowVehicleInfo", "dc/d23/class_boat_hud.html#a89e3a1349b64ad418ee1bf0321691b92", null ],
+    [ "UpdateEngineBlink", "dc/d23/class_boat_hud.html#a1f855727e69d44fbae877757e320d8f3", null ],
+    [ "UpdateEngineIcon", "dc/d23/class_boat_hud.html#af3ec906f60a18e0961241707772d8ce9", null ],
+    [ "UpdateFuelIcon", "dc/d23/class_boat_hud.html#a62362e8eb25b7a83ca375a3fdb9f3dbc", null ],
+    [ "UpdateGear", "dc/d23/class_boat_hud.html#a689f18ee5d206d676fc317dc3e63a8f1", null ],
+    [ "UpdateSpeedPointer", "dc/d23/class_boat_hud.html#a59a1a3df6ca91e5e9d71d5faf47a9ff3", null ],
+    [ "ENGINE_BLINK_DURATION", "dc/d23/class_boat_hud.html#a4db2bc60266b4c29cc73cfbc5b56b5a2", null ],
+    [ "m_CurrentVehicle", "dc/d23/class_boat_hud.html#a85c59057dcb4175f84ce1b49be316482", null ],
+    [ "m_EngagedGear", "dc/d23/class_boat_hud.html#a5273fe5abf17562873a231876fd57c24", null ],
+    [ "m_EngineHealthLevel", "dc/d23/class_boat_hud.html#ab51a53d11c53ed5db63e3088db6378d6", null ],
+    [ "m_EngineLight", "dc/d23/class_boat_hud.html#a96b91e37718fc933a4872498749ffa3a", null ],
+    [ "m_FadeTimer", "dc/d23/class_boat_hud.html#a79a052338c3173b1574df790c8eb1c19", null ],
+    [ "m_FuelLevel", "dc/d23/class_boat_hud.html#a5d13f481192d94a3e332bdabf42e902b", null ],
+    [ "m_FuelLight", "dc/d23/class_boat_hud.html#afa6e323c8730c28755fbd0249a42abb5", null ],
+    [ "m_HasEngine", "dc/d23/class_boat_hud.html#adc432503e28819520a6156502056fe5c", null ],
+    [ "m_SpeedPointer", "dc/d23/class_boat_hud.html#afc66a73f03e1ff240ef215790a41593b", null ],
+    [ "m_TimeSinceEngineBlink", "dc/d23/class_boat_hud.html#abb1391d3072c40775c8a082a55d8bf5b", null ],
+    [ "m_TimeSinceEngineHit", "dc/d23/class_boat_hud.html#a4a58e6cce93608c7fb0670914925da1a", null ]
+];
